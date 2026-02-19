@@ -1,0 +1,173 @@
+html,body{
+    height: 100%;
+    padding: 0%;
+    margin:0;
+    height:max-content;
+}
+body{
+    background-image: url("image.png");
+    background-size:contain;
+    background-repeat: repeat;
+   
+ backdrop-filter: blur(5px);
+
+}
+
+h1
+{
+   font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#bg{
+  
+ height:100px;
+}
+a{
+    text-decoration: none;
+    color: whitesmoke;
+    font-size: xx-large;
+}
+
+
+.btn,.buynow{
+    border-radius: 28px;
+    font-size:20px;
+    backdrop-filter: blur(100px);
+    background-color:rgba(244, 99, 77, 0.9);
+    border:1px solid rgba(0, 0, 0, 0.9);
+    padding: 10px 20px;
+}
+
+
+.buynow{
+  margin-left: 21%;
+}
+.btn{
+    margin:30%;
+}
+.buynow1{
+    border-radius: 28px;
+    font-size:30px;
+    backdrop-filter: blur(100px);
+  
+    background-color:rgba(244, 99, 77, 0.9);
+    border:1px solid rgba(0, 0, 0, 0.9);
+    padding: 10px 20px; 
+    margin-left: 21%;
+}
+.frontbox{ 
+   margin:10%;
+   width:60%;
+   height:100%;
+   font-size: 14px; 
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  border-radius: 30px;
+    border: 1px solid rgb(228, 216, 216);
+    backdrop-filter:blur(5px);
+}
+.lastbox{
+
+    display: flex;
+    align-items: center;
+   gap:60px;
+    height:60%;width:60%;
+  
+    margin:100px 400px;
+    border-radius: 30px;
+      background-color: rgba(244, 99, 77, 0.8);
+    backdrop-filter:blur(5px);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.prodiv{
+    margin-left:1%;
+    margin-bottom: 7%;
+    margin-right:1%;
+    margin-top: 0;
+    height:60%;
+    width:25%;
+    background-color: rgba(244, 99, 77, 0.8);
+    border-radius:25px ;
+ border: 1px solid rgb(228, 216, 216);
+    backdrop-filter:blur(5px);
+}
+.proimg{
+    margin-top: 5px;
+    margin-left:15%;
+    height:50%;
+    width:70%;
+    border-radius: 20%;
+}
+.o{
+    margin-top: 0%;
+    backdrop-filter:blur(5px);
+}
+.op{
+    margin-top:2%;
+    margin-bottom:5%; height: 5%;font-style:oblique; font-size: 30px;
+}
+.names{
+    text-align:center;
+    font-size:25px;
+    font-weight: 50px;
+    color: black;
+}
+#allprodiv{ 
+    
+    margin:0;   
+
+    backdrop-filter:blur(50zpx);
+    height: max-content;
+    display:flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+}
+
+
+
+nav{
+height: 10%;
+display:flex;   
+align-items: center;
+justify-content:space-around;
+  border:1px solid hsl(0, 0%, 0%);
+  background-color: rgba(244, 99, 77, 0.9);
+}
+
+@media (max-width: 768px) {
+h1{
+    font-size: 23px;
+}
+
+  .lastbox {
+    margin-left:10%;
+   width:90%;
+  }
+  .o{
+    margin-top:0%;
+  }
+.op{
+    height:3%;
+}
+  .prodiv {
+    width: 90%;
+  }
+
+  .frontbox{
+    margin:auto;
+    width:90%;
+  }
+  a {
+    font-size: 16px;
+  }
+
+  .btn, .buynow {
+   
+    font-size: 20px;
+  }
+  .buynow1{
+  width:Auto;
+  font-size:10px;
+  margin:10%
+  }
+}

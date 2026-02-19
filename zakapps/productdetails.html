@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="style.css">
+    <script src="app.js"></script>
+</head>
+<body>
+     <nav>
+        <a href="home.html"><h1>Zakkie</h1></a>
+        <a  href="home.html">Home</a>
+        <a href="products.html">Products</a>
+         <a  href="addto.html">Carts: <span id="no">0</span></a>
+    </nav>
+        <div class="lastbox">
+       <img id="pimg" style="margin-top: 5px;
+        margin:5%;
+        height:50%;
+        width:30%;
+        border: 5px solid black;
+        border-radius: 20%;">
+
+        <div style="display: inline-block;">
+            <h1 id="pname"></h1>
+            <h3  style="
+            
+            font-size: 25px;" id="pprice"></h3>
+            <a  class="buynow1"   href="Ordered.html">BUY NOW</a>
+<button class="buynow1"  onclick="changeon()" style="margin-top:10%;  background-color:rgb(76, 102, 207);">Add To Cart</button> 
+
+<script>
+const params = new URLSearchParams(window.location.search);
+
+let name = params.get("name");
+let price = params.get("price");
+let img = params.get("img");
+
+document.getElementById("pname").innerText = name;
+document.getElementById("pprice").innerText = "Rs. " + price;
+document.getElementById("pimg").src = img;
+</script>
+
+</body>
+</html>
